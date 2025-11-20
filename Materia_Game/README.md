@@ -856,7 +856,7 @@ SOFTWARE.
 
 **Vlad Darius Turlas**
 
-- GitHub: [@vlad-darius-turlas](https://github.com/vlad-darius-turlas)
+- GitHub: [@Comictor2RO](https://github.com/Comictor2RO)
 - 42 Intra: vturlas
 - School: 42 School
 
